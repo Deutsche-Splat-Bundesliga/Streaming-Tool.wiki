@@ -13,4 +13,4 @@ A: Yes, you can! We ask that you:
 * Change the organisation identity
 * Keep the project open source
 
-As per the GNU General Public License 3.0, you are allowed to use and modify this tool as you see fit, as long as you keep it open source. For more info, see LICENSE in the repository.
+As per the GNU General Public License 3.0, you are allowed to use and modify this tool as you see fit, as long as you keep it open source. For more info, see [LICENSE](https://github.com/Hazeolation/Streaming-Tool/blob/master/LICENSE) in the repository.
