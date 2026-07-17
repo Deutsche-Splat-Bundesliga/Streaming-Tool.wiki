@@ -1,14 +1,13 @@
-# Frequently Asked Questions
-## Q: How can I run this project?
-A: You can run one of the following files to automatically start the project:
+# How can I run this project?
+You can run one of the following files to automatically start the project:
 * start.bat
 * start.sh
 * start.exe
 
 If you run into permission issues, please check your computer's script policy.
 
-## Can I use this tool for myself?
-A: Yes, you can! We ask that you:
+# Can I use this tool for myself?
+Yes, you can! We ask that you:
 * Fork the repository
 * Change the organisation identity
 * Keep the project open source
