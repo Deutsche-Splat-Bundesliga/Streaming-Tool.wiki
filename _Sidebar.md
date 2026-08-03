@@ -14,10 +14,10 @@
 * [Workflows][Workflows]
 
 
-[Frontend-ESLint](https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/eslint.md)
-[Frontend-Technical-Documentation](https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/frontend.md)
-[Frontend-Unit-Tests](https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/unit-tests.md)
-[Backend-Technical-Documentation](https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/backend/backend.md)
-[Backend-Unit-Tests](https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/backend/unit-tests.md)
-[End-To-End-Tests](https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/e2e-tests.md)
-[Workflows](https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/workflows.md)
+[Frontend-ESLint]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/eslint.md
+[Frontend-Technical-Documentation]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/frontend.md
+[Frontend-Unit-Tests]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/unit-tests.md
+[Backend-Technical-Documentation]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/backend/backend.md
+[Backend-Unit-Tests]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/backend/unit-tests.md
+[End-To-End-Tests]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/e2e-tests.md
+[Workflows]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/workflows.md
