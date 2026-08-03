@@ -1,14 +1,14 @@
 # Frontend Documentation
-* [ESLint](./Frontend-Documentation/ESLint.md)
-* [Technical Documentation](./Frontend-Documentation/Technical-Documentation.md)
-* [Unit-Tests](./Frontend-Documentation/Unit-Tests.md)
+* [[ESLint|Frontend-Documentation/ESLint]]
+* [[Technical Documentation|Frontend-Documentation/Technical-Documentation]]
+* [[Unit-Tests|Frontend-Documentation/Unit-Tests]]
 
 # Backend Documentation
-* [Technical Documentation](./Backend-Documentation/Technical-Documentation.md)
-* [Unit-Tests](./Backend-Documentation/Unit-Tests.md)
+* [[Technical Documentation|Backend-Documentation/Technical-Documentation]]
+* [[Unit-Tests|Backend-Documentation/Unit-Tests]]
 
 # End-To-End Test Documentation
-* [End-To-End Tests](./End-To-End-Tests.md)
+* [[End-To-End Tests|End-To-End-Tests]]
 
 # Workflow Documentation
-* [Workflows](./Workflows.md)
+* [[Workflows|Workflows]]
