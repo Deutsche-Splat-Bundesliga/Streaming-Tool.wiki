@@ -9,18 +9,18 @@ This manual is for streamers, OBS operators, broadcast operators, and production
 
 ## Chapters
 
-1. [Getting Started](Manual_Getting-Started.md)
-2. [OBS Setup](Manual_OBS-Setup.md)
-3. [Control Panel](Manual_Control-Panel.md)
-4. [Overlay Guide](Manual_Overlay-Guide.md)
-5. [Broadcast Workflow](Manual_Broadcast-Workflow.md)
-6. [Match Operations](Manual_Match-Operations.md)
-7. [Audio and Video](Manual_Audio-and-Video.md)
-8. [Troubleshooting](Manual_Troubleshooting.md)
-9. [Emergency Procedures](Manual_Emergency-Procedures.md)
-10. [Production Roles](Manual_Production-Roles.md)
-11. [Quick Reference](Manual_Quick-Reference.md)
-12. [Technical Reference](Manual_Technical-Reference.md)
+1. [Getting Started](Manual_Getting-Started)
+2. [OBS Setup](Manual_OBS-Setup)
+3. [Control Panel](Manual_Control-Panel)
+4. [Overlay Guide](Manual_Overlay-Guide)
+5. [Broadcast Workflow](Manual_Broadcast-Workflow)
+6. [Match Operations](Manual_Match-Operations)
+7. [Audio and Video](Manual_Audio-and-Video)
+8. [Troubleshooting](Manual_Troubleshooting)
+9. [Emergency Procedures](Manual_Emergency-Procedures)
+10. [Production Roles](Manual_Production-Roles)
+11. [Quick Reference](Manual_Quick-Reference)
+12. [Technical Reference](Manual_Technical-Reference)
 
 ## The Basic Workflow
 
@@ -89,4 +89,4 @@ http://localhost:4200/overlay/end-screen
 
 ---
 
-[🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Getting-Started.md)
+[🏠 Start](Manual_Home) | [Next Chapter →](Manual_Getting-Started)
