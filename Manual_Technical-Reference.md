@@ -153,4 +153,4 @@ See the repository's current documentation for developer-specific setup and impl
 
 ---
 
-[← Previous Chapter](Manual_Quick-Reference.md) | [🏠 Start](Manual_Home.md)
+[← Previous Chapter](Manual_Quick-Reference) | [🏠 Start](Manual_Home)

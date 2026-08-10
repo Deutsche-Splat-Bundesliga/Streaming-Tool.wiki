@@ -109,11 +109,11 @@ Check:
 4. Are the overlays also affected?
 5. Can the Streaming Tool be restarted?
 
-See [Troubleshooting](Manual_Troubleshooting.md) for more information.
+See [Troubleshooting](Manual_Troubleshooting) for more information.
 
 > [!TIP]
 > If the Control Panel is unavailable during a live broadcast, prioritize keeping gameplay and commentary on air. The overlay can be corrected later.
 
 ---
 
-[← Previous Chapter](Manual_OBS-Setup.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Overlay-Guide.md)
+[← Previous Chapter](Manual_OBS-Setup) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Overlay-Guide)

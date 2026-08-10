@@ -164,4 +164,4 @@ Is the Streaming Tool running?
 
 ---
 
-[← Previous Chapter](Manual_Audio-and-Video.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Emergency-Procedures.md)
+[← Previous Chapter](Manual_Audio-and-Video) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Emergency-Procedures)

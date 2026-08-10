@@ -113,4 +113,4 @@ Before going live, verify:
 
 ---
 
-[← Previous Chapter](Manual_Getting-Started.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Control-Panel.md)
+[← Previous Chapter](Manual_Getting-Started) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Control-Panel)

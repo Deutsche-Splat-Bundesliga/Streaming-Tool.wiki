@@ -103,4 +103,4 @@ A clean broadcast without an overlay is better than a broken overlay covering th
 
 ---
 
-[← Previous Chapter](Manual_Match-Operations.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Troubleshooting.md)
+[← Previous Chapter](Manual_Match-Operations) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Troubleshooting)

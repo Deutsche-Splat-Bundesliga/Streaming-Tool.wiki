@@ -111,4 +111,4 @@ A safe scene should ideally contain:
 
 ---
 
-[← Previous Chapter](Manual_Troubleshooting.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Production-Roles.md)
+[← Previous Chapter](Manual_Troubleshooting) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Production-Roles)

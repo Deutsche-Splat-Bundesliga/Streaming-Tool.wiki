@@ -141,4 +141,4 @@ Wrong score?
 
 ---
 
-[← Previous Chapter](Manual_Production-Roles.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Technical-Reference.md)
+[← Previous Chapter](Manual_Production-Roles) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Technical-Reference)

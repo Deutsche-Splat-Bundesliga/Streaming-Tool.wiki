@@ -101,4 +101,4 @@ The recommended startup order is:
 
 ---
 
-[← Previous Chapter](Manual_Home.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_OBS-Setup.md)
+[← Previous Chapter](Manual_Home) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_OBS-Setup)

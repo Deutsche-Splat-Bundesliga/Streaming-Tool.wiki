@@ -108,4 +108,4 @@ This gives the Control Panel operator an explicit, verifiable result.
 
 ---
 
-[← Previous Chapter](Manual_Emergency-Procedures.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Quick-Reference.md)
+[← Previous Chapter](Manual_Emergency-Procedures) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Quick-Reference)

@@ -145,4 +145,4 @@ After the final game:
 
 ---
 
-[← Previous Chapter](Manual_Overlay-Guide.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Match-Operations.md)
+[← Previous Chapter](Manual_Overlay-Guide) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Match-Operations)

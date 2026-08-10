@@ -132,4 +132,4 @@ http://localhost:4200/overlay/score-box
 
 ---
 
-[← Previous Chapter](Manual_Control-Panel.md) | [🏠 Start](Manual_Home.md) | [Next Chapter →](Manual_Broadcast-Workflow.md)
+[← Previous Chapter](Manual_Control-Panel) | [🏠 Start](Manual_Home) | [Next Chapter →](Manual_Broadcast-Workflow)
