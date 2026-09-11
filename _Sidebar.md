@@ -14,21 +14,28 @@
 - [Quick Reference](Manual_Quick-Reference)
 - [Technical Reference](Manual_Technical-Reference)
 
+# Contributions
+
+- [Translations](Contributions_Translations)
+
 # Frontend Documentation
-* [ESLint][Frontend-ESLint]
-* [Technical Documentation][Frontend-Technical-Documentation]
-* [Unit-Tests][Frontend-Unit-Tests]
+
+- [ESLint][Frontend-ESLint]
+- [Technical Documentation][Frontend-Technical-Documentation]
+- [Unit-Tests][Frontend-Unit-Tests]
 
 # Backend Documentation
-* [Technical Documentation][Backend-Technical-Documentation]
-* [Unit-Tests][Backend-Unit-Tests]
+
+- [Technical Documentation][Backend-Technical-Documentation]
+- [Unit-Tests][Backend-Unit-Tests]
 
 # End-To-End Test Documentation
-* [End-To-End Tests][End-To-End-Tests]
+
+- [End-To-End Tests][End-To-End-Tests]
 
 # Workflow Documentation
-* [Workflows][Workflows]
 
+- [Workflows][Workflows]
 
 [Frontend-ESLint]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/eslint.md
 [Frontend-Technical-Documentation]: https://github.com/Hazeolation/Streaming-Tool/blob/master/docs/frontend/frontend.md
